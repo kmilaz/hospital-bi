@@ -1,0 +1,16 @@
+# Sistem operasi
+.DS_Store
+Thumbs.db
+
+# File sementara Microsoft Office
+~$*.docx
+~$*.xlsx
+
+# Log dan cadangan Pentaho
+*.log
+*.bak
+
+# Dump dan cadangan basis data
+*.dump
+*.backup
+*.sql.gz
